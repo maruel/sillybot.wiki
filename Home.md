@@ -1,3 +1,3 @@
 Home!
 
-![Meme Lord in Training](/mem_lord.png)
+![Meme Lord in Training](meme_lord.png)
